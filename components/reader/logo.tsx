@@ -1,0 +1,2 @@
+/** The MIA wordmark, drawn from Unbounded Black and stored as a shape so no font has to load. */
+export const Logo = () => <svg className="logo" viewBox="0 0 350.5 100" role="img" aria-label="MIA"><path fill="currentColor" d="M162 0V100H129.3V12.9L135.6 13.7L102 100H68L34.4 14.1L40.7 13.2V100H8V0H61.2L91.1 81.5H79.2L108.8 0ZM176.7 0H211.1V100H176.7ZM249.5 83.2V55.9H317.6V83.2ZM307.1 0 350.9 100H314.3L279.7 15.2H288.5L254 100H217.3L261.2 0Z" /></svg>
